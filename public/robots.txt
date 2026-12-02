@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /analytics
+Disallow: /api/
+Disallow: /thanks
+Disallow: /form-detect.html
+
+Sitemap: https://jdmconsultantsllc.com/sitemap.xml
